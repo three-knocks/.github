@@ -1,4 +1,4 @@
-[![Three Knocks. Three doors open onto a castle at sunset, a yellow tram in Lviv and a frog wearing a crown.](https://raw.githubusercontent.com/three-knocks/.github/main/profile/three-doors.svg)](https://threeknocks.games/)
+[![Three Knocks. Three doors open onto a castle at sunset, a yellow tram in Lviv and a frog wearing a crown.](https://raw.githubusercontent.com/three-knocks/.github/main/profile/three-doors.svg)](https://threeknocks.group/)
 
 ## Pick a door
 
@@ -83,4 +83,4 @@ Now shout **SPLASH!** Fold down two fingers. How many frogs are left? Just one, 
 
 ---
 
-**Still curious?** [Knock three times on our front door.](https://threeknocks.games/)
+**Still curious?** [Knock three times on our front door.](https://threeknocks.group/)
